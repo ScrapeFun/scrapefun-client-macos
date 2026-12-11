@@ -1,0 +1,33 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>ScrapeFun Client</title>
+        <item>
+            <title>0.8.14</title>
+            <pubDate>Thu, 10 Dec 2026 19:51:30 -0700</pubDate>
+            <sparkle:version>0.8.14</sparkle:version>
+            <sparkle:shortVersionString>0.8.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p>ScrapeFun 0.8.13</p>
+<p>通过 GitHub 下载的 macOS 客户端现已支持从应用菜单检查并安装更新。</p>
+<p>改进</p>
+<p>• 客户端会先校验更新包。安装前会保存播放进度。</p>
+<p>更新前须知</p>
+<p>• 如果当前安装的是仅支持手动下载的 0.8.12，请下载新版 DMG 覆盖安装一次。</p>
+<p>• 安装包适用于运行 macOS 26.0 或更新版本的 Apple Silicon Mac。DMG 未经过 Apple 公证，首次打开时可能需要在系统设置中确认。</p>
+<p>ScrapeFun 0.8.13</p>
+<p>The macOS client downloaded from GitHub now supports checking for and installing updates from the app menu.</p>
+<p>Improvements</p>
+<p>• ScrapeFun verifies the update and saves playback progress before installing it.</p>
+<p>Before updating</p>
+<p>• If you installed the manual-download edition of 0.8.12, install the new DMG over it once.</p>
+<p>• This installer is for Apple Silicon Macs running macOS 26.0 or later. The DMG is not notarized by Apple. You may need to approve opening it in System Settings the first time.</p>]]></description>
+            <enclosure url="https://github.com/ScrapeFun/scrapefun-client-macos/releases/download/v0.8.13/scrapefun-client-electron-macos-0.8.13-stable-arm64.dmg" length="205076129" type="application/octet-stream" sparkle:edSignature="AiObXfmnsZemIcThxMb8OHN36nA0VUk6fXoU6iLGk1DoRDjlF/jEQeZaCvethkmi0fuMwxCJNPNCUCRM9LsVBg=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: pQcCNTqAI7MBMGGcXMoDKFmpqs4BjNlsky+h6RLJdAAi3DMA3KdazWrULx3qXBy+nX6hvGET2Qo7LHqCb/fQAQ==
+length: 2319
+-->
